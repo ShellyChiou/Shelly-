@@ -1,12 +1,11 @@
 # 作業 1：CNN 參數調整實驗（Fashion-MNIST）
 
-以課堂提供的 CNN 程式為基礎，調整訓練參數、卷積通道數、正規化方法與網路架構，提高 Fashion-MNIST 測試集準確度。
+將 CNN 從兩層卷積改成三個卷積區塊，加入批次正規化（Batch Normalization），並將訓練週期從 5 次增加到 12 次。
 
-**結果：** （填原始程式與最終版的測試準確度）
+**實驗結果**　報告指標摘要中的測試準確度 94.38%，Macro Precision 94.35%，Macro Recall 94.38%。
 
 | 檔案 | 說明 |
 | --- | --- |
-| （你的 notebook 檔名） | （這個版本改了什麼、準確度多少） |
-| `report.pdf` | 實驗報告（拿掉學號的版本） |
+| [report.pdf](report.pdf) | 實驗報告 |
 
-**執行環境：** Google Colab，Tesla T4，PyTorch。
+**執行環境**　Google Colab，Tesla T4，PyTorch。

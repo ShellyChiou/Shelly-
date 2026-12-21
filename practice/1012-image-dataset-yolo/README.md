@@ -1,6 +1,11 @@
 # 10/12 影像資料蒐集、標註與 YOLO 資料集
 
-| 檔案 | 說明 |
+資料集只有咖啡杯（`coffee_mug`）一個類別，類別編號為 `0`。
+
+| 檔案或資料夾 | 內容 |
 | --- | --- |
-| （你的 notebook 檔名） | （說明） |
-| `dataset/` | 自建資料集的 `data.yaml`、標註與來源清單（網路圖片有版權，不放圖片） |
+| [data.yaml](dataset/data.yaml) | 設定類別與影像路徑 |
+| [labels/train](dataset/labels/train) | 訓練集的 16 份標註 |
+| [labels/val](dataset/labels/val) | 驗證集的 4 份標註 |
+
+原始影像未收錄。使用時將 `dataset` 放在 `/content/`，或修改 `data.yaml` 的 `path`。把與標註同名的 JPG 影像分別放進 `dataset/images/train/` 和 `dataset/images/val/`。
