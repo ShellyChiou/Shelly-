@@ -23,9 +23,10 @@
 | --- | --- | --- | --- |
 | 作業 1 | CNN 參數調整（Fashion-MNIST） | 測試準確度 94.38% | [實驗報告](homework/hw1-cnn-fashion-mnist/report.pdf) |
 | 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | 測試準確度 95.26% | [實作報告](homework/hw2-construction-safety-cnn/report.pdf) |
+| 作業 | MATLAB 證書 | 「MATLAB 入門之旅」完成度 100%（2 小時） | [證書資料](homework/matlab-certificate) |
 | 練習 1012 | YOLO 咖啡杯資料集 | 20 份標註檔，訓練集 16 份、驗證集 4 份 | [設定與標註](practice/1012-image-dataset-yolo) |
 | 練習 1116 | MATLAB 相機校正 | 儲存棋盤格相機校正參數 | [校正結果](practice/1116-camera-calibration) |
-| 課堂練習 | MATLAB 入門與 3D 視覺 | 「MATLAB 入門之旅」完成度 100%，另有三項 3D 視覺練習 | [成果摘要](practice/README.md#matlab-與-3d-視覺) |
+| 課堂練習 | MATLAB 與 3D 視覺 | 相機投影、人臉特徵點與月球地形重建 | [成果摘要](practice/README.md#matlab-與-3d-視覺) |
 | 期末專題 | 跌倒偵測識別（瀏覽器端姿勢估計） | 9 種模型 × 2,017 部影片評估，F1 最高 77.76% | [final-project](final-project) |
 
 ## 期末專題：跌倒偵測識別
@@ -56,13 +57,18 @@
 
 ![安全帽分類的測試準確度、混淆矩陣與各類召回率](docs/images/hw2-results.png)
 
+### [MATLAB 證書](homework/matlab-certificate)
+
+2026 年 11 月 16 日完成 MathWorks「MATLAB 入門之旅」自學課程，取得課程結業證書。
+
 ## 資料夾結構
 
 ```
 Shelly-/
 ├── homework/                 作業
 │   ├── hw1-cnn-fashion-mnist/        CNN 參數調整（Fashion-MNIST）
-│   └── hw2-construction-safety-cnn/  工地安全檢查 CNN
+│   ├── hw2-construction-safety-cnn/  工地安全檢查 CNN
+│   └── matlab-certificate/           MATLAB 證書
 ├── practice/                 課堂練習
 │   ├── 1012-image-dataset-yolo/      影像蒐集、標註與資料集
 │   └── 1116-camera-calibration/      MATLAB 相機校正
