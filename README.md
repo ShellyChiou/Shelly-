@@ -23,7 +23,7 @@
 | --- | --- | --- | --- |
 | 作業 1 | CNN 參數調整（Fashion-MNIST） | 測試準確度 94.38% | [實驗報告](homework/hw1-cnn-fashion-mnist/report.pdf) |
 | 作業 2 | 工地安全檢查 CNN（安全帽辨識＋電子圍籬） | 測試準確度 95.26% | [實作報告](homework/hw2-construction-safety-cnn/report.pdf) |
-| 作業 | MATLAB 證書 | 「MATLAB 入門之旅」完成度 100%（2 小時） | [證書資料](homework/matlab-certificate) |
+| 作業 | MATLAB 證書 | 「MATLAB 入門之旅」完成度 100%（2 小時） | [證書照片](homework/matlab-certificate/matlab-onramp.png) |
 | 練習 1012 | YOLO 咖啡杯資料集 | 20 份標註檔，訓練集 16 份、驗證集 4 份 | [設定與標註](practice/1012-image-dataset-yolo) |
 | 練習 1116 | MATLAB 相機校正 | 儲存棋盤格相機校正參數 | [校正結果](practice/1116-camera-calibration) |
 | 課堂練習 | MATLAB 與 3D 視覺 | 相機投影、人臉特徵點與月球地形重建 | [成果摘要](practice/README.md#matlab-與-3d-視覺) |
@@ -59,7 +59,7 @@
 
 ### [MATLAB 證書](homework/matlab-certificate)
 
-2026 年 11 月 16 日完成 MathWorks「MATLAB 入門之旅」自學課程，取得課程結業證書。
+![Chiou Yun Ling 的 MATLAB 入門之旅結業證書，2026 年 11 月 16 日完成 100% 課程](homework/matlab-certificate/matlab-onramp.png)
 
 ## 資料夾結構
 
